@@ -1,0 +1,131 @@
+
+.my-orders-page {
+  min-height: 80vh;
+  padding: 50px 8%;
+  background: #f8f9fc;
+}
+
+.my-orders-page h1 {
+  text-align: center;
+  font-size: 32px;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.orders-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 35px;
+}
+
+.no-orders {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.no-orders h2 {
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.no-orders p {
+  color: #64748b;
+}
+
+.orders-list {
+  max-width: 850px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.order-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 15px;
+}
+
+.order-header h3 {
+  color: #172554;
+  margin-bottom: 5px;
+}
+
+.order-header p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.order-status {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.order-details {
+  padding: 18px 0;
+  color: #475569;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.ordered-products h4 {
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.ordered-product {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+}
+
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #e2e8f0;
+  color: #172554;
+  font-size: 18px;
+}
+
+.order-total strong {
+  color: #2563eb;
+}
+
+@media (max-width: 600px) {
+  .my-orders-page {
+    padding: 30px 15px;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+
+  .order-header {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .ordered-product {
+    font-size: 14px;
+  }
+}

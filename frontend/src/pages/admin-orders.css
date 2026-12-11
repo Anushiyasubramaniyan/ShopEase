@@ -1,0 +1,195 @@
+
+.admin-orders-page {
+  padding: 35px;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.admin-orders-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.admin-orders-header h1 {
+  font-size: 28px;
+  color: #172554;
+  margin-bottom: 6px;
+}
+
+.admin-orders-header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.refresh-orders-btn {
+  background: #1e40af;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.refresh-orders-btn:hover {
+  background: #1d4ed8;
+}
+
+.orders-count {
+  margin-bottom: 18px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.admin-orders-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.admin-orders-table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: collapse;
+}
+
+.admin-orders-table th,
+.admin-orders-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.admin-orders-table th {
+  background: #eff4ff;
+  color: #1e3a8a;
+  font-weight: 700;
+}
+
+.admin-orders-table td {
+  color: #334155;
+}
+
+.admin-orders-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.order-status-badge {
+  display: inline-block;
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #e0e7ff;
+  color: #3730a3;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-update-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-update-control select {
+  padding: 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+  color: #334155;
+  min-width: 145px;
+}
+
+.status-update-control select:focus {
+  border-color: #2563eb;
+}
+
+.update-status-btn {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 7px;
+  background: #16a34a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.update-status-btn:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.update-status-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.orders-success-message {
+  background: #dcfce7;
+  color: #166534;
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.orders-error-message {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.no-orders {
+  background: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.no-orders h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.no-orders p {
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .admin-orders-page {
+    padding: 18px;
+  }
+
+  .admin-orders-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-orders-header h1 {
+    font-size: 23px;
+  }
+
+  .refresh-orders-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-orders-page {
+    padding: 12px;
+  }
+
+  .admin-orders-table th,
+  .admin-orders-table td {
+    padding: 12px;
+    font-size: 12px;
+  }
+}
